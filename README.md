@@ -1,6 +1,6 @@
 ![logo](https://github.com/abhisheksealofficial/abhisheksealofficial/blob/main/Software%20Engineer.jpg)
 <h1 align="center">Hi 👋, I'm Abhishek Seal</h1>
-<h3 align="center">AI Software Engineer @Invisible Technologies || Former Software Developer Intern @IBM </h3>
+<h3 align="center">Trainee Associate Intern @Tech Mahindra </h3>
 
 <img align="right" alt="coding" width="400" src="https://github.com/abhisheksealofficial/abhisheksealofficial/blob/main/Software_Engineer.jpg">
 
